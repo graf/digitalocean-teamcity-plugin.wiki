@@ -19,7 +19,9 @@ dokku domains:add tc.example.com
 dokku postgres:create tc
 dokku postgres:link tc tc
 ```
-**Create Docker file**
+**Create Dockerfile**
+
+_As alternative to Dokerfile method you could use method described [here](http://dokku.viewdocs.io/dokku/deployment/methods/images/#deploying-from-a-docker-registry)_
 ```
 mkdir tc
 git init
